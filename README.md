@@ -1,4 +1,4 @@
-# A Kubernetes Deployed Implemenation of Java with Spring Boot and Spring Cloud Microservices
+# A Kubernetes Deployed Java with Spring Boot and Spring Cloud Microservices
 
 Microservices:  
 Order Microservice   
