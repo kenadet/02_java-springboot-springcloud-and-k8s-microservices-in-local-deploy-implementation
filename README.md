@@ -1,4 +1,4 @@
-# A Study Implmentation of Java Spring Boot, Spring Cloud Microservices
+# A Study Implmentation of Java Spring Boot, and Spring Cloud Microservices
 
 Microservices:  
 Order Microservice   
