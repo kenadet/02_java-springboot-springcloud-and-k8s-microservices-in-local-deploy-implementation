@@ -1,10 +1,10 @@
-# A Kubernetes Deployed Java with Spring Boot and Spring Cloud Microservices
-
-Microservices:  
+### Microservices:  
 Order Microservice   
 Bookkeeping or Catalog Microservice   
 Config Server  
-Gateway Microservice     
+Gateway Microservice 
+
+### Setup:
 
 To run, on cli, from project root directory, do `tilt up` to startup microservices. 
 
